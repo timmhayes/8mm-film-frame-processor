@@ -1,0 +1,6 @@
+_bak
+__pycache__
+yolo11n.pt
+yolov8n.pt
+test_results.jpg
+*.log

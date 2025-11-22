@@ -1,0 +1,8 @@
+# YOLO dataset configuration
+path: C:\Users\tim\Programming\8mm-film-frame-processor\yolo_dataset  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+
+# Classes
+nc: 1  # number of classes
+names: ['sprocket']  # class names

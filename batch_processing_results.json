@@ -1,0 +1,32 @@
+{
+    "statistics": {
+        "total_movies": 2,
+        "successful": 1,
+        "failed": 1,
+        "skipped": 0,
+        "start_time": "2025-10-16 21:53:09.400194",
+        "end_time": "2025-10-17 08:36:28.194151"
+    },
+    "results": [
+        {
+            "folder": "E:\\Movie Source\\50. 7 inch reel 1",
+            "name": "50. 7 inch reel 1",
+            "status": "failed",
+            "detection_success": false,
+            "video_success": false,
+            "error": "Detection timed out after 1 hour",
+            "frame_count": 31426,
+            "output_video": null
+        },
+        {
+            "folder": "E:\\Movie Source\\50. 7 inch reel 2",
+            "name": "50. 7 inch reel 2",
+            "status": "success",
+            "detection_success": true,
+            "video_success": true,
+            "error": null,
+            "frame_count": 30589,
+            "output_video": "E:\\Movie Source\\50. 7 inch reel 2\\50. 7 inch reel 2.mp4"
+        }
+    ]
+}

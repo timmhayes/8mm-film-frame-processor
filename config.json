@@ -1,0 +1,25 @@
+{
+    "sprocket_detection": {
+        "min_area": 1000,
+        "max_area": 200000,
+        "min_aspect_ratio": 0.23,
+        "max_aspect_ratio": 2.0,
+        "left_region_width": 0.3,
+        "confidence_threshold": 0.3,
+        "iou_threshold": 0.5
+    },
+    "frame_processing": {
+        "crop_left": 13,
+        "crop_top": -518,
+        "fixed_output_width": 1476,
+        "fixed_output_height": 1022
+    },
+    "paths": {
+        "input_directory": "D:\\Movie Source\\52. Misc\\Input",
+        "output_directory": "D:\\Movie Source\\52. Misc\\Output"
+    },
+    "video_output": {
+        "main_video": "D:\\Movie Source\\52. Misc\\Test.mp4",
+        "comparison_video": "D:\\Movie Source\\52. Misc\\Test_comparison.mp4"
+    }
+}
